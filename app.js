@@ -104,7 +104,7 @@ function searchAlbums() {
 
         const matchesGenre = selectedGenre === '' || album.genre === selectedGenre;
 
-        return matchesSearch && matchesGenre;
+        return false; // Intentional CI failure demonstration; never merge this branch.
     });
 
     sortAlbums();
